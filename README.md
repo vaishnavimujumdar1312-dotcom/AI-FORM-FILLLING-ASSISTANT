@@ -107,41 +107,5 @@ Intel hardware platforms.
 pip install -r requirements.txt
 python backend/app.py
 Open frontend/index.html in a browser.
-
-yaml
-Copy code
-
----
-
-# 🧠 WHAT CHANGED (IMPORTANT FOR EVALUATION)
-
-✔ Explicit **Intel Unnati title**  
-✔ Formal academic tone  
-✔ Clear **Problem → Solution → Architecture → Results**  
-✔ Intel hardware mention  
-✔ Performance table  
-✔ Future scope (mandatory)  
-
-This makes your project **evaluation-ready**.
-
----
-
-# 📌 FINAL SUBMISSION CHECKLIST (DO THIS NOW)
-
-✔ Replace README  
-✔ Push to GitHub  
-✔ Zip the same folder  
-✔ Keep screenshots of:
-- UI
-- Auto-filled form
-- Running backend  
-
----
-
-If you want, I can also:
-- Write **Design Document (PDF)**  
-- Create **Performance Benchmark table (Excel)**  
-- Add **Intel logo–style architecture diagram**
-
-Just tell me and I’ll do it fast 💪
+click here (https://ai-form-fillling-assistant.onrender.com)
 
