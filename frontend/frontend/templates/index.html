@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Form Filling Assistant</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        input { margin: 5px; padding: 8px; width: 300px; }
+        button { padding: 8px 15px; }
+    </style>
+</head>
+<body>
+
+<h2>AI-Powered Form Filling Assistant</h2>
+
+<form id="form">
+    Name: <br><input id="name"><br>
+    DOB: <br><input id="dob"><br>
+    Aadhaar: <br><input id="aadhaar"><br>
+    PAN: <br><input id="pan"><br>
+</form>
+
+<br>
+<input type="file" id="file">
+<button onclick="upload()">Upload Document</button>
+
+<script>
+function upload() {
+    let file = document.getElementById("file").files[0];
+    let formData = new FormData();
+    formData.append("file", file);
+
+    fetch("http://127.0.0.1:5000/upload", {
+        method: "POST",
+        body: formData
+    })
+    .then(res => res.json())
+    .then(data => {
+        document.getElementById("name").value = data.name;
+        document.getElementById("dob").value = data.dob;
+        document.getElementById("aadhaar").value = data.aadhaar;
+        document.getElementById("pan").value = data.pan;
+    });
+}
+</script>
+
+</body>
+</html>
